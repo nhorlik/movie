@@ -1,0 +1,1 @@
+//scriptelni nem fogok
